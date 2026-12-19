@@ -711,3 +711,22 @@ document.getElementById("tab-orario").addEventListener("click", () => {
 
   document.getElementById("tab-orario").classList.add("attivo");
 });
+
+function mostraScheda(nome) {
+  const schede = ["attivita", "eventi", "note", "orario"];
+
+  schede.forEach(scheda => {
+    document.getElementById(`pannello-${scheda}`).hidden =
+      scheda !== nome;
+
+    document.getElementById(`tab-${scheda}`).classList.toggle(
+      "attivo",
+      scheda === nome
+    );
+  });
+}
+
+document.getElementById("tab-attivita").addEventListener("click", () => mostraScheda("attivita"));
+document.getElementById("tab-eventi").addEventListener("click", () => mostraScheda("eventi"));
+document.getElementById("tab-note").addEventListener("click", () => mostraScheda("note"));
+document.getElementById("tab-orario").addEventListener("click", () => mostraScheda("orario"));
