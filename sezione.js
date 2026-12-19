@@ -698,3 +698,16 @@ function escapeHtml(testo) {
    --------------------------------------------------------- */
 eliminaSvolteScadute();
 renderElencoAttivita();
+
+document.getElementById("tab-orario").addEventListener("click", () => {
+  document.getElementById("pannello-attivita").hidden = true;
+  document.getElementById("pannello-eventi").hidden = true;
+  document.getElementById("pannello-note").hidden = true;
+  document.getElementById("pannello-orario").hidden = false;
+
+  document.querySelectorAll(".sotto-tab button").forEach(btn => {
+    btn.classList.remove("attivo");
+  });
+
+  document.getElementById("tab-orario").classList.add("attivo");
+});

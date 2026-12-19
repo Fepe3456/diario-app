@@ -596,3 +596,26 @@ body.tema-personale .pulsante-stato { color: var(--color-personale); }
   .chip-attivita { font-size: 0.65rem; }
   .linguetta { padding: 20px; }
 }
+
+
+/* =========================================================
+   ORARIO SCOLASTICO
+   ========================================================= */
+
+#pannello-orario .contenitore-orario {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+#pannello-orario .contenitore-orario img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 55vh;
+  object-fit: contain;
+  margin: 0 auto;
+}
